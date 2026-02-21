@@ -31,7 +31,7 @@ SECRET_KEY = 'django-insecure-2z9!)kcu&35as#iy547q+0!5&_9s&@p$c1m^*sqbgkqsoo^ptf
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['neth.com', 'www.neth.com', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['neth-shop.up.railway.app', 'www.neth-shop.up.railway.app', 'localhost', '127.0.0.1']
 
 
 # Application definition
